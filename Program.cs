@@ -138,6 +138,8 @@ namespace Polimorfismo
             while (!sair)
             {
                 Console.Clear(); // Limpa a tela
+                
+                // Exibe um menu interativo na tela
                 Console.WriteLine("==================== MENU PRINCIPAL ====================");
                 Console.WriteLine("1. Polimorfismo estático - Sobrecarga de métodos");
                 Console.WriteLine("2. Polimorfismo dinâmico - Sobrescrita de métodos");
@@ -148,30 +150,35 @@ namespace Polimorfismo
                 // Tenta converter a entrada do usuário para um número inteiro
                 if (int.TryParse(Console.ReadLine(), out int opcao))
                 {
-                    // 3. Usa uma estrutura switch para decidir qual método invocar
+                    // Usa uma estrutura 'switch' para decidir qual método invocar
                     switch (opcao)
                     {
                         case 1:
-                            Console.Clear();
+                            Console.Clear(); // Limpa a tela
                             
-                            Calculadora calculadora = new Calculadora();
+                            Calculadora calculadora = new Calculadora(); // Cria um objeto para chamar os métodos da classe Calculadora
                             
+                            // Variáveis para receber os resultados dos cálculos realizados
                             int resultado1, resultado2;
                             double resultado3;
                             
+                            // Atribui a cada variável o resultado da execução de cada um dos métodos
                             resultado1 = calculadora.Somar(2, 3);
                             resultado2 = calculadora.Somar(3, 2, 1);
                             resultado3 = calculadora.Somar(6.5, 3.5);
                             
-                            Console.WriteLine("\nPressione qualquer tecla para continuar...");
-                            Console.ReadKey();
-                            Console.Clear();
+                            Console.WriteLine("\nPressione qualquer tecla para continuar..."); // Pausa a execução e exibe uma mensagem na tela
+                            Console.ReadKey(); // Aguarda pressionamento de tecla pelo usuário
+                            Console.Clear(); // Limpa a tela
+                            
+                            // Exibe os resultados da execução de cada método
                             Console.WriteLine($"O resultado do primeiro cálculo (dois números inteiros 2 e 3) é {resultado1}.");
                             Console.WriteLine($"O resultado do segundo cálculo (três números inteiros 3, 2 e 1) é {resultado2}.");
                             Console.WriteLine($"O resultado do terceiro cálculo (dois números decimais 6.5 e 3.5) é {resultado3}.");
                             Console.WriteLine("\nOs três métodos possuem o mesmo nome, Somar(). A quantidade de parâmetros entre eles é diferente.");
                             Console.WriteLine("\nPerceba que ao passar a quantidade de parâmetros esperada, o compilador decide qual método executar.");
-                            break;
+                            
+                            break; // Sai da estrutura 'switch'
 
                         case 2:
                             Console.Clear();
