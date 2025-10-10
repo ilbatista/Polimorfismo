@@ -154,41 +154,41 @@ namespace Polimorfismo
                     switch (opcao)
                     {
                         case 1:
-                            Console.Clear(); // Limpa a tela
+                            Console.Clear(); // Limpa a tela.
                             
                             Calculadora calculadora = new Calculadora(); // Cria um objeto para chamar os métodos da classe Calculadora
                             
-                            // Variáveis para receber os resultados dos cálculos realizados
+                            // Variáveis para receber os resultados dos cálculos realizados.
                             int resultado1, resultado2;
                             double resultado3;
                             
-                            // Atribui a cada variável o resultado da execução de cada um dos métodos
+                            // Atribui a cada variável o resultado da execução de cada um dos métodos.
                             resultado1 = calculadora.Somar(2, 3);
                             resultado2 = calculadora.Somar(3, 2, 1);
                             resultado3 = calculadora.Somar(6.5, 3.5);
                             
-                            Console.WriteLine("\nPressione qualquer tecla para continuar..."); // Exibe uma mensagem na tela
-                            Console.ReadKey(); // Pausa a execução e aguarda pressionamento de tecla pelo usuário
-                            Console.Clear(); // Limpa a tela
+                            Console.WriteLine("\nPressione qualquer tecla para continuar..."); // Exibe uma mensagem na tela.
+                            Console.ReadKey(); // Pausa a execução e aguarda pressionamento de tecla pelo usuário.
+                            Console.Clear(); // Limpa a tela.
                             
-                            // Exibe os resultados da execução de cada método
+                            // Exibe os resultados da execução de cada método.
                             Console.WriteLine($"O resultado do primeiro cálculo (dois números inteiros 2 e 3) é {resultado1}.");
                             Console.WriteLine($"O resultado do segundo cálculo (três números inteiros 3, 2 e 1) é {resultado2}.");
                             Console.WriteLine($"O resultado do terceiro cálculo (dois números decimais 6.5 e 3.5) é {resultado3}.");
                             Console.WriteLine("\nOs três métodos possuem o mesmo nome, Somar(). A quantidade de parâmetros entre eles é diferente.");
                             Console.WriteLine("\nPerceba que ao passar a quantidade de parâmetros esperada, o compilador decide qual método executar.");
                             
-                            break; // Sai da estrutura 'switch'
+                            break; // Sai da estrutura 'switch'.
 
                         case 2:
-                            Console.Clear(); // Limpa a tela
+                            Console.Clear(); // Limpa a tela.
                             
                             Console.WriteLine("Criando uma lista de objetos da classe Animal."); // Exibe uma mensagem na tela...
                             List<Animal> animais = new List<Animal>(); // ...e cria uma lista de objetos da classe 'Animal'.
                             
                             Console.WriteLine("\nCriando objetos da classe base (Animal) e derivadas (Cachorro e Gato)."); // Exibe uma mensagem na tela...
                             
-                            // ...e cria objetos das classes 'Animal' e derivadas
+                            // ...e cria objetos das classes 'Animal' e derivadas.
                             Animal animalGenerico = new Animal("Animal genérico");
                             Cachorro cachorro = new Cachorro("Rex");
                             Gato gato = new Gato("Frajola");
@@ -214,16 +214,16 @@ namespace Polimorfismo
                                 animal.FazerSom(); // ...executando o método 'FazerSom()' para cada objeto da lista.
                             }
                             
-                            break; // Sai da estrutura 'switch'
+                            break; // Sai da estrutura 'switch'.
 
                         case 0:
-                            sair = true; // Altera a flag para sair do loop while
-                            Console.WriteLine("Saindo... Obrigado por utilizar o programa!"); // Exibe uma mensagem final na tela
-                            break; // Sai da estrutura 'switch'
+                            sair = true; // Altera a flag para sair do loop while.
+                            Console.WriteLine("Saindo... Obrigado por utilizar o programa!"); // Exibe uma mensagem final na tela.
+                            break; // Sai da estrutura 'switch'.
 
                         default:
                             Console.WriteLine("Opção inválida! Por favor, tente novamente."); // Exibe uma mensagem informativa na tela.
-                            break; // Sai da estrutura 'switch'
+                            break; // Sai da estrutura 'switch'.
                     }
                 }
                 else
@@ -231,11 +231,11 @@ namespace Polimorfismo
                     Console.WriteLine("Entrada inválida! Por favor, digite um número correspondente à opção."); // Exibe uma mensagem informativa na tela.
                 }
 
-                // Pausa a execução para que o usuário possa ver o resultado antes do menu ser exibido novamente
+                // Pausa a execução para que o usuário possa ver o resultado antes do menu ser exibido novamente.
                 if (!sair)
                 {
-                    Console.WriteLine("\nPressione qualquer tecla para voltar ao menu..."); // Exibe uma mensagem na tela
-                    Console.ReadKey(); // Pausa a execução e aguarda pressionamento de tecla pelo usuário
+                    Console.WriteLine("\nPressione qualquer tecla para voltar ao menu..."); // Exibe uma mensagem na tela.
+                    Console.ReadKey(); // Pausa a execução e aguarda pressionamento de tecla pelo usuário.
                 }
             }
         }
